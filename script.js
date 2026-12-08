@@ -25,3 +25,13 @@ const gameBoard = (() => {
 
     return { getBoard, placeMark, resetBoard };
 })();
+
+function createPlayer(name, mark) {
+    let score = 0;
+    const getName = () => name;
+    const getMark = () => mark;
+    const getScore = () => score;
+    const addScore = () => { score++; };
+
+    return { getName, getMark, getScore, addScore };
+}
